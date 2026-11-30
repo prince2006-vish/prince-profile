@@ -183,14 +183,14 @@ const PROJECTS = [
     github: "https://github.com/prince2006-vish",
 },
 {
-    number: "06",
-    title: "ToolVerse",
-    category: "Fullstack",
-    description: "A sleek, modern demo website designed for Sycoriyan - showcasing its brand, services, and digital solutions with a clean UI, smooth animations, and fully responsive layout. Built to demonstrate creative frontend design and brand presentation.",
-    technologies: ["React", "JavaScript", "CSS", "Node.js", "MongoDB"],
-    image: "/projects/project6.png",
-    live: "https://tool-verse-beta.vercel.app/",
-    github: "https://github.com/prince2006-vish",
+  number: "06",
+  title: "ToolVerse",
+  category: "Fullstack",
+  description: "A powerful, all-in-one digital tools platform designed to simplify everyday tasks. ToolVerse provides a wide collection of 149+ online tools for image processing, PDF conversion, text utilities, productivity, and more. Built with a modern, responsive UI, smooth interactions, and a scalable full-stack architecture, offering users easy access to essential digital tools.",
+  technologies: ["React", "JavaScript", "Tailwind CSS", "Node.js", "MongoDB"],
+  image: "/projects/project6.png",
+  live: "https://tool-verse-beta.vercel.app/",
+  github: "https://github.com/prince2006-vish",
 }
 ];
 
