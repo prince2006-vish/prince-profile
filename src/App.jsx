@@ -191,6 +191,16 @@ const PROJECTS = [
   image: "/projects/project6.png",
   live: "https://tool-verse-beta.vercel.app/",
   github: "https://github.com/prince2006-vish",
+},
+{
+  number: "07",
+  title: "Hotel and Banquet",
+  category: "Frontend Website Design",
+  description: "A modern, responsive website for a hotel and banquet facility, showcasing rooms, amenities, event spaces, and booking options with an intuitive user interface.",
+  technologies: ["React", "JavaScript", "Tailwind CSS", "Node.js"],
+  image: "/projects/project7.png",
+  live: "https://hotelandbanquet.vercel.app/",
+  github: "https://github.com/prince2006-vish",
 }
 ];
 
